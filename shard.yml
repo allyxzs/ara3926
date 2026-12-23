@@ -1,0 +1,10 @@
+name: ara3926
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Interest Scenarios — local scenario simulator for interest & loans with side-by-side comparison and charts (ARA 3926, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3926:
+    main: src/main.cr
